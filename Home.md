@@ -1,1 +1,1 @@
-Welcome to the put_on wiki!
+[[ER図]]
